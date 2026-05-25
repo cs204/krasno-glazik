@@ -1,2 +1,2 @@
-# krasno-glazik
+# krasno-glazik / Voronaya
 psets
